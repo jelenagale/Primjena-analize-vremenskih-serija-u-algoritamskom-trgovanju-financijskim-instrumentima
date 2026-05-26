@@ -1,0 +1,7 @@
+Model,MAE,RMSE,MAPE (%),Dir. točnost (%),Scenarij
+Naive,707.7,844.48,11.26,0.0,Static
+Drift,412.77,495.89,6.6,58.1,Static
+Mean,2328.56,2376.04,38.39,0.0,Static
+ARIMA,706.98,843.82,11.25,5.24,Static
+HW,306.99,379.22,4.92,54.11,Static
+Prophet,229.58,289.56,3.91,54.36,Static

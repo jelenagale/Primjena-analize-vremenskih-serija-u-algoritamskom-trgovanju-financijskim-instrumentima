@@ -1,0 +1,5 @@
+Model,MAE,RMSE,MAPE (%),Dir. točnost (%)
+Naive,2.63,3.89,1.19,51.87
+ARIMA,2.65,3.92,1.19,51.12
+Holt-Winters,17.29,20.08,7.43,51.37
+Prophet,20.54,23.18,8.8,53.12
