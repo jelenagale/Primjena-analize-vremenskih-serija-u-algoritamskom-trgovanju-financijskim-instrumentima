@@ -1,0 +1,2 @@
+# Primjena-analize-vremenskih-serija-u-algoritamskom-trgovanju-financijskim-instrumentima
+U radu su proučeni postupci analize vremenskih serija (ARIMA, Holt-Wintersova metoda i Prophet model). Prikupljeni su povijesni podatci o cijenama indeksa S&amp;P 500 (^GSPC) i dionice AAPL te je ostvaren sustav za predviđanje koji objedinjuje sva tri modela. Vrednovanje je provedeno mjerama MAE, RMSE i MAPE, a rezultati su uspoređeni i analizirani.
